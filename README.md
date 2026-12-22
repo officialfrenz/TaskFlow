@@ -27,7 +27,7 @@ SaaS / Productivity · React + Node/Express + Postgres + Redis
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/officialfrenz/TaskFlow.git
+git clone https://github.com/officialfrenz/TaskFlow
 cd TaskFlow
 
 # 2. Start the backend
