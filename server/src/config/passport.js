@@ -16,6 +16,7 @@ passport.deserializeUser(async (id, done) => {
   }
 });
 
+if (process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET) {
 passport.use(
   new GoogleStrategy(
     {
@@ -61,7 +62,9 @@ passport.use(
     }
   )
 );
+}
 
+if (process.env.GITHUB_CLIENT_ID && process.env.GITHUB_CLIENT_SECRET) {
 passport.use(
   new GitHubStrategy(
     {
@@ -107,5 +110,6 @@ passport.use(
     }
   )
 );
+}
 
 module.exports = passport;
