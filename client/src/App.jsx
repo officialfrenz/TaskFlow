@@ -1,3 +1,4 @@
+
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 import Login from './pages/Login';
 import Register from './pages/Register';
@@ -6,6 +7,7 @@ import Dashboard from './pages/Dashboard';
 import Projects from './pages/Projects';
 import ProjectDetail from './pages/ProjectDetail';
 import ProtectedRoute from './components/ProtectedRoute';
+import { AuthProvider } from './context/AuthContext';
 import { WebSocketProvider } from './context/WebSocketContext';
 
 const router = createBrowserRouter([
@@ -29,8 +31,10 @@ const router = createBrowserRouter([
 
 export default function App() {
   return (
-    <WebSocketProvider>
-      <RouterProvider router={router} />
-    </WebSocketProvider>
+    <AuthProvider>
+      <WebSocketProvider>
+        <RouterProvider router={router} />
+      </WebSocketProvider>
+    </AuthProvider>
   );
 }
