@@ -3,7 +3,7 @@ import { createContext, useContext, useState, useEffect, useRef, useCallback } f
 const WebSocketContext = createContext(null);
 
 const WS_URL =
-  process.env.VITE_WS_URL ||
+  import.meta.env.VITE_WS_URL ||
   (window.location.protocol === 'https:' ? 'wss://' : 'ws://') +
   window.location.hostname +
   (window.location.port ? ':' + window.location.port : '') +
