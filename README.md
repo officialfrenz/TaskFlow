@@ -26,23 +26,24 @@ SaaS / Productivity · React + Node/Express + Postgres + Redis
 ## Quick start
 
 ```bash
-# 1. Infra
-cd /home/latentprocess/HermesLab/TaskFlow
-docker compose up -d
+# 1. Clone the repository
+git clone https://github.com/officialfrenz/TaskFlow.git
+cd TaskFlow
 
-# 2. Backend
-cd server
-cp .env.example .env   # edit GOOGLE/GITHUB/SMTP values as needed
+# 2. Start the backend
+cd TaskFlow/server
+cp .env.example .env
 npm install
-npm run dev            # :5000
+npm run dev  # http://localhost:5000
 
-# 3. Frontend (new terminal)
-cd /home/latentprocess/HermesLab/TaskFlow/client
+# 3. Start the frontend (open a new terminal)
+cd ~/TaskFlow/client
 npm install
-npm run dev            # :5173
+npm run dev  # http://localhost:5173
 ```
 
-Open `http://localhost:5173`. Register, log in, create a project, and manage tasks.
+Open `http://localhost:5173` in your browser.
+Register, log in, create a project, and manage tasks.
 
 ## Endpoints
 
